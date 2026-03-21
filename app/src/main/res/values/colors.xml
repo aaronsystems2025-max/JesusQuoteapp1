@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#5D4037</color>
+    <color name="primary_dark">#321911</color>
+    <color name="accent">#FFD700</color>
+    <color name="background_light">#FDF5E6</color>
+    <color name="background_dark">#1A1208</color>
+    <color name="status_bar">#5D4037</color>
+    <color name="navigation_bar">#FDF5E6</color>
+    <color name="ic_launcher_background">#080C1A</color>
+
+    <!-- Dark mode colors -->
+    <color name="primary_dark_mode">#D7A96B</color>
+    <color name="accent_dark_mode">#FFAB40</color>
+    <color name="status_bar_dark">#1A1208</color>
+    <color name="navigation_bar_dark">#2C1F0E</color>
+</resources>

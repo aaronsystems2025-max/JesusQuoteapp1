@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Word of Hope</string>
+    <string name="app_name_full">Daily Bible Verse - Inspirational Scriptures</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_prayers">Prayers</string>
+    <string name="nav_bible">Bible</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Messages -->
+    <string name="welcome_message">✨ Take a moment. Breathe. Reflect. ✨</string>
+    <string name="receive_gods_word">🙏 Receive God\'s Word</string>
+    <string name="explore_more">📚 Explore More Verses</string>
+    <string name="streak_text">🔥 %d day streak • Keep going!</string>
+
+    <!-- Feedback -->
+    <string name="added_to_favorites">❤️ Added to favorites</string>
+    <string name="removed_from_favorites">💔 Removed from favorites</string>
+    <string name="sharing">📤 Preparing to share...</string>
+    <string name="reflecting">📝 Take a moment to reflect...</string>
+    <string name="new_message">✨ A new message for you</string>
+    <string name="language_updated">🌍 Language updated</string>
+
+    <!-- Errors -->
+    <string name="error_general">Something went wrong</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_no_verses">No verses found</string>
+</resources>
